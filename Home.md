@@ -1,20 +1,10 @@
 下图为序号生成组件的序列图，相关配置信息参考 表格1。按下图如果有多台机器都使用此序号生成组件，
 那么每台机器都从DB申请一段序号到本地后再分配，因此多机下序号也不会重复。
+![](https://github.com/wangwanghelp/image/blob/master/sequence/image1.png)
+![](https://github.com/wangwanghelp/image/blob/master/sequence/image3.png)
 
-表格1：配置详细描述
-配置名称
-描述
-默认值
-cur	当前可用序号值	1
-max	当前最大可用序号值	Long.MAX_VALUE
-min	该序号名称最小序号值	1
-step	生成序号的步长，也就是2个序号之间的差值	1
-count	
-一次从数据库捞取的序号个数
-100
-is_loop	序号是否循环使用，当序号到最大值后是否再重新从最小值开始生成序号	N
-使用方法
 1.依赖包导入
+下载好源码后deploy到私服
 <dependency>
     <groupId>com.tongbanjie.finsupport.component</groupId>
  <artifactId>sequence</artifactId>
@@ -27,7 +17,7 @@ is_loop	序号是否循环使用，当序号到最大值后是否再重新从最
  <property name="dataSourceName" value="dataSource"></property>
  </bean>
 3.代码使用，建议seqName为表名，最长64位，避免和他人重复
-
+![](https://github.com/wangwanghelp/image/blob/master/sequence/image2.png)
 
 
 附1：sequence表结构
