@@ -4,13 +4,18 @@
 ![](https://github.com/wangwanghelp/image/blob/master/sequence/image3.png)
 
 1.依赖包导入
-下载好源码后deploy到私服 <dependency> <groupId>com.tongbanjie.finsupport.component</groupId> <artifactId>sequence</artifactId> <version>1.0.5</version> </dependency>
+下载好源码后deploy到私服 
+`<dependency> 
+    <groupId>com.tongbanjie.finsupport.component</groupId> 
+    <artifactId>sequence</artifactId> 
+    <version>1.0.5</version>
+</dependency>`
 2.初始化bean，注意数据源选择当前系统使用的数据源。并确保数据库种有sequence表
 <!-- 序号生成服务 -->
- <bean name="sequenceService"
+ `<bean name="sequenceService"
  class="com.tongbanjie.finsupport.component.sequence.SequenceService">
- <property name="dataSourceName" value="dataSource"></property>
- </bean>
+     <property name="dataSourceName" value="dataSource"></property>
+ </bean>`
 3.代码使用，建议seqName为表名，最长64位，避免和他人重复
 ![](https://github.com/wangwanghelp/image/blob/master/sequence/image2.png)
 
