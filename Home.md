@@ -5,11 +5,7 @@
 
 1.依赖包导入
 下载好源码后deploy到私服
-<dependency>
-    <groupId>com.tongbanjie.finsupport.component</groupId>
- <artifactId>sequence</artifactId>
- <version>1.0.5</version>
- </dependency>
+<dependency> <groupId>com.tongbanjie.finsupport.component</groupId> <artifactId>sequence</artifactId> <version>1.0.5</version> </dependency>
 2.初始化bean，注意数据源选择当前系统使用的数据源。并确保数据库种有sequence表
 <!-- 序号生成服务 -->
  <bean name="sequenceService"
